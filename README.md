@@ -62,3 +62,4 @@ Adopt the habit of selecting categories manually from day one. The default every
 OnePlus and Smart Switch are trademarks of their respective owners. This page is an independent write-up and is not affiliated with or endorsed by OnePlus. Behavior may differ across app versions and phone models.
 
 <!-- m:cef806e479 -->
+
